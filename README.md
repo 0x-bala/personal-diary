@@ -86,3 +86,11 @@ The workflow in `.github/workflows/build-windows-exe.yml` automatically runs `py
 ```powershell
 pytest -v
 ```
+
+---
+
+## Contributing & License
+
+Contributions are welcome! See [CONTRIBUTING.md](CONTRIBUTING.md) for setup and guidelines.
+
+Licensed under the [MIT License](LICENSE).
