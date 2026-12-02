@@ -4,6 +4,14 @@ A private, offline-first personal diary desktop application for Windows built wi
 
 ---
 
+## Download (Windows x64)
+
+Download the latest standalone **`PersonalDiary.exe`** from the GitHub Releases page:
+
+- **[Download PersonalDiary.exe (v1.0.0)](https://github.com/0x-bala/personal-diary/releases/tag/v1.0.0)** — double-click to run, no Python installation required.
+
+---
+
 ## Features
 
 - **Zero-Knowledge Encryption:** Every entry is encrypted locally with **AES-256-GCM** using a 256-bit Data Encryption Key wrapped with **scrypt** (`n=32768, r=8, p=1`) and random 16-byte salts before saving locally or uploading to GitHub.
