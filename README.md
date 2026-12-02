@@ -11,7 +11,8 @@ A private, offline-first personal diary desktop application for Windows built wi
 - **Master Password + Recovery Key:** Lock/unlock with your master password, auto-lock after inactivity, and recover access with your 24-character Recovery Key.
 - **Offline-First GitHub Sync:** Saves locally first, then syncs on startup, after saving, or when clicking **Sync now**.
 - **Conflict Preservation:** If the same entry is modified on two different computers, both copies are preserved (`(Conflict Copy)`).
-- **Rich Diary Editor:** Title, editable date & time, timezone-aware `created_at` / `updated_at` timestamps, mood, tags, Bold / Italic / Underline / Bullet Lists, auto-save while typing, live clock, calendar highlighting, search & filters, Dark/Light themes, and PDF export.
+- **Rich Diary Editor:** Title, editable date & time, timezone-aware `created_at` / `updated_at` timestamps, mood, tags, Bold / Italic / Underline / Bullet Lists, auto-save while typing, live word & character count, live clock, calendar highlighting, search & filters, Dark/Light themes, and PDF export.
+- **Encrypted 30-Day Trash:** Soft-deleted entries stay encrypted in Trash for 30 days with preview and restore options before automatic permanent removal.
 
 ---
 
